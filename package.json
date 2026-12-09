@@ -1,0 +1,43 @@
+{
+  "name": "cite-truth",
+  "version": "1.0.0",
+  "description": "Zero-dependency AI-hallucinated citation & BibTeX verifier — cross-checks DOIs, titles, authors & years against Crossref, OpenAlex, and arXiv.",
+  "homepage": "https://kestreldevtools.site/cite.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/augustfu-droid/cite-truth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/augustfu-droid/cite-truth/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "cite-truth": "bin/cite-truth.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "mcp": "node ./bin/cite-truth.mjs mcp"
+  },
+  "keywords": [
+    "bibtex",
+    "citations",
+    "hallucination",
+    "academic",
+    "crossref",
+    "openalex",
+    "arxiv",
+    "latex",
+    "mcp",
+    "research"
+  ]
+}
