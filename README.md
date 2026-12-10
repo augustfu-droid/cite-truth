@@ -1,5 +1,10 @@
 # cite-truth — Catch AI-Hallucinated Citations & Fake DOIs
 
+[![npm version](https://img.shields.io/npm/v/cite-truth.svg)](https://www.npmjs.com/package/cite-truth)
+[![HOL Verified 100/100](https://img.shields.io/badge/HOL%20Awesome%20AI%20Plugins-100%2F100%20Verified-10b981)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1736)
+[![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Directory-6366f1)](https://glama.ai/mcp/servers/@augustfu-droid/cite-truth)
+[![Free Web App](https://img.shields.io/badge/Browser%20App-Free%20%26%20Zero%20Install-f59e0b)](https://kestreldevtools.site/cite.html)
+
 > **Verify BibTeX & references against official Crossref, OpenAlex, and arXiv APIs before you submit.**  
 > Zero runtime dependencies · Free Browser App ([kestreldevtools.site/cite.html](https://kestreldevtools.site/cite.html)) · CLI + Auto-Fix `.bib` · Built-in stdio MCP Server
 
