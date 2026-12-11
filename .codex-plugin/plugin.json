@@ -1,0 +1,33 @@
+{
+  "name": "cite-truth",
+  "version": "1.0.0",
+  "description": "Zero-dependency AI-hallucinated citation & BibTeX verifier cross-checking DOIs, titles, authors, and years against Crossref, OpenAlex, and arXiv.",
+  "author": {
+    "name": "Kestrel DevTools",
+    "url": "https://kestreldevtools.site/"
+  },
+  "homepage": "https://kestreldevtools.site/cite.html",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "bibtex",
+    "citations",
+    "doi",
+    "crossref",
+    "openalex",
+    "arxiv"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CiteTruth",
+    "shortDescription": "Catch AI-hallucinated BibTeX citations & fake DOIs against Crossref, OpenAlex & arXiv",
+    "developerName": "Kestrel DevTools",
+    "category": "Research & Academic",
+    "websiteURL": "https://kestreldevtools.site/cite.html",
+    "privacyPolicyURL": "https://kestreldevtools.site/privacy.html",
+    "termsOfServiceURL": "https://kestreldevtools.site/terms.html",
+    "defaultPrompt": [
+      "Verify every BibTeX entry in refs.bib against Crossref, OpenAlex, and arXiv and generate a corrected .bib file."
+    ]
+  }
+}

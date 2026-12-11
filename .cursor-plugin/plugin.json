@@ -1,0 +1,19 @@
+{
+  "name": "cite-truth",
+  "version": "1.0.0",
+  "description": "Zero-dependency AI-hallucinated citation & BibTeX verifier cross-checking DOIs, titles, authors, and years against Crossref, OpenAlex, and arXiv.",
+  "author": {
+    "name": "Kestrel DevTools",
+    "email": "augustfu-droid@users.noreply.github.com"
+  },
+  "homepage": "https://kestreldevtools.site/cite.html",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "bibtex",
+    "citations",
+    "doi",
+    "arxiv"
+  ],
+  "mcpServers": ".mcp.json"
+}

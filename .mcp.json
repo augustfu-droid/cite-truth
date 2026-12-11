@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "cite-truth": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "cite-truth@1.0.0",
+        "mcp"
+      ]
+    }
+  }
+}
