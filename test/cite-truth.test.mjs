@@ -171,3 +171,36 @@ test('formatBibtexEntry produces valid clean BibTeX output', () => {
   assert.ok(out.includes('author = {Alice Smith and Bob Lee},'));
   assert.ok(out.includes('doi = {10.1000/xyz},'));
 });
+
+test('renderHtmlReport supports print-ready Chinese academic report (lang: zh) with strict CSP', () => {
+  const summary = {
+    generatedAt: '2026-12-12T12:00:00Z',
+    counts: { total: 2, verified: 1, mismatch: 0, suspectedHallucination: 1 },
+    results: [
+      {
+        verdict: 'VERIFIED',
+        cited: { title: 'Attention Is All You Need' },
+        reasons: ['Matched official arXiv record.'],
+        diffs: [],
+        match: { source: 'arXiv', title: 'Attention Is All You Need', year: 2017, citations: 140000, doi: '10.48550/arXiv.1706.03762' },
+        correctedBibtex: '@inproceedings{vaswani2017, title = {Attention Is All You Need}, year = {2017}}',
+      },
+      {
+        verdict: 'SUSPECTED_HALLUCINATION',
+        cited: { title: 'Quantum Toaster Telepathy' },
+        reasons: ['DOI returned HTTP 404 across Crossref and OpenAlex.'],
+        diffs: [],
+        match: null,
+        correctedBibtex: null,
+      },
+    ],
+  };
+  const html = renderHtmlReport(summary, { lang: 'zh' });
+  assert.ok(html.includes('lang="zh-CN"'));
+  assert.ok(html.includes(REPORT_CSP));
+  assert.ok(html.includes('论文参考文献防 AI 幻觉核验报告'));
+  assert.ok(html.includes('真实通过'));
+  assert.ok(html.includes('疑似 AI 编造'));
+  assert.ok(html.includes('@media print'));
+  assert.equal(/\son(?:click|load|error)=/i.test(html), false);
+});

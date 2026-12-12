@@ -19,6 +19,7 @@ Usage:
 Options:
   --fix <out.bib>     Write verified & auto-corrected BibTeX entries to file
   --html <out.html>   Write strict-CSP HTML audit report to file
+  --lang <en|zh>      Report language for --html output (default: en)
   --json              Output JSON report to stdout
   -v, --version       Print version
   -h, --help          Show help`);
@@ -26,7 +27,7 @@ Options:
 
 function parseArgs(argv) {
   const args = argv.slice(2);
-  const opts = { command: 'help', target: null, fixPath: null, htmlPath: null, json: false };
+  const opts = { command: 'help', target: null, fixPath: null, htmlPath: null, lang: 'en', json: false };
   if (args.length === 0) return opts;
   for (let i = 0; i < args.length; i++) {
     const a = args[i];
@@ -36,6 +37,7 @@ function parseArgs(argv) {
     if (a === '--json') { opts.json = true; continue; }
     if (a === '--fix' && args[i + 1]) { opts.fixPath = args[++i]; continue; }
     if (a === '--html' && args[i + 1]) { opts.htmlPath = args[++i]; continue; }
+    if (a === '--lang' && args[i + 1]) { opts.lang = args[++i].toLowerCase() === 'zh' ? 'zh' : 'en'; continue; }
     if (!a.startsWith('-') && !opts.target) { opts.target = a; continue; }
   }
   return opts;
@@ -87,7 +89,7 @@ async function main() {
     fs.writeFileSync(path.resolve(opts.fixPath), fixedEntries.join('\n\n') + '\n', 'utf8');
   }
   if (opts.htmlPath) {
-    fs.writeFileSync(path.resolve(opts.htmlPath), renderHtmlReport(summary), 'utf8');
+    fs.writeFileSync(path.resolve(opts.htmlPath), renderHtmlReport(summary, { lang: opts.lang }), 'utf8');
   }
 
   if (opts.json) {
