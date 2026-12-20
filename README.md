@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/cite-truth.svg)](https://www.npmjs.com/package/cite-truth)
 [![HOL Verified 100/100](https://img.shields.io/badge/HOL%20Awesome%20AI%20Plugins-100%2F100%20Verified-10b981)](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1736)
-[![Glama MCP](https://img.shields.io/badge/Glama-MCP%20Directory-6366f1)](https://glama.ai/mcp/servers/@augustfu-droid/cite-truth)
+[![CiteTruth MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/augustfu-droid/cite-truth/badges/score.svg)](https://glama.ai/mcp/servers/augustfu-droid/cite-truth)
 [![Free Web App](https://img.shields.io/badge/Browser%20App-Free%20%26%20Zero%20Install-f59e0b)](https://kestreldevtools.site/cite.html)
 
 > **Verify BibTeX & references against official Crossref, OpenAlex, and arXiv APIs before you submit.**  
@@ -33,6 +33,13 @@ npx cite-truth mcp
 ## Try Free in Your Browser (Zero Install)
 
 Paste your `.bib` or reference list directly at **[https://kestreldevtools.site/cite.html](https://kestreldevtools.site/cite.html)** (runs 100% client-side via official Crossref & OpenAlex CORS APIs).
+
+## Companion Local AI DevTools by Kestrel DevTools
+
+- **[Agent Usage Radar](https://kestreldevtools.site/radar.html)** (`npx agent-usage-radar ui`): Audit local token & AIGC credit spend across 38+ AI tools (Official MCP Registry).
+- **[RulesLint](https://kestreldevtools.site/rules.html)** (`npx rules-lint`): Catch invisible Unicode backdoors & conflicts in `CLAUDE.md`, `AGENTS.md` & `.cursorrules` (Official MCP Registry).
+- **[MCP Bloat Auditor](https://github.com/augustfu-droid/mcp-bloat)** (`npx mcp-bloat`): Measure MCP `tools/list` schema token overhead and audit `mcp.json` secrets.
+- **[TokenGuard MCP](https://github.com/augustfu-droid/tokenguard-mcp)** (`npx tokenguard-mcp`): Repo token budgeter, context packer & secret guard.
 
 ## License
 
