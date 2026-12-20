@@ -1,13 +1,13 @@
 {
   "name": "cite-truth",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency AI-hallucinated citation & BibTeX verifier cross-checking DOIs, titles, authors, and years against Crossref, OpenAlex, and arXiv.",
   "mcpServers": {
     "cite-truth": {
       "command": "npx",
       "args": [
         "-y",
-        "cite-truth@1.0.0",
+        "cite-truth@1.0.1",
         "mcp"
       ]
     }

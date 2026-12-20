@@ -1,7 +1,7 @@
 {
   "name": "cite-truth",
   "displayName": "CiteTruth",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency AI-hallucinated citation & BibTeX verifier cross-checking DOIs, titles, authors, and years against Crossref, OpenAlex, and arXiv.",
   "author": {
     "name": "Kestrel DevTools",

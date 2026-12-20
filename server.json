@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.augustfu-droid/cite-truth",
+  "title": "CiteTruth MCP",
+  "description": "Verify BibTeX citations & DOIs against Crossref, OpenAlex & arXiv to catch fakes.",
+  "repository": {
+    "url": "https://github.com/augustfu-droid/cite-truth",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "websiteUrl": "https://kestreldevtools.site/cite.html",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "cite-truth",
+      "version": "1.0.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

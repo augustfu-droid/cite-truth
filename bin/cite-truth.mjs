@@ -6,7 +6,7 @@ import { verifyBatch } from '../src/verifier.mjs';
 import { renderHtmlReport } from '../src/report-html.mjs';
 import { startMcpServer } from '../src/mcp-server.mjs';
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 function printHelp() {
   console.log(`cite-truth v${VERSION} — Catch AI-Hallucinated Citations & Fake DOIs

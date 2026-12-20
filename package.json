@@ -1,6 +1,7 @@
 {
   "name": "cite-truth",
-  "version": "1.0.0",
+  "mcpName": "io.github.augustfu-droid/cite-truth",
+  "version": "1.0.1",
   "description": "Zero-dependency AI-hallucinated citation & BibTeX verifier — cross-checks DOIs, titles, authors & years against Crossref, OpenAlex, and arXiv.",
   "homepage": "https://kestreldevtools.site/cite.html",
   "repository": {
