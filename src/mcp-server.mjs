@@ -5,7 +5,7 @@
 import { parseInput } from './parser.mjs';
 import { verifyBatch } from './verifier.mjs';
 
-const SERVER_INFO = { name: 'cite-truth', version: '1.0.1' };
+const SERVER_INFO = { name: 'cite-truth', version: '1.0.2' };
 
 const TOOLS = [
   {

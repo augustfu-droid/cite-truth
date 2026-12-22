@@ -7,13 +7,13 @@
     "url": "https://github.com/augustfu-droid/cite-truth",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://kestreldevtools.site/cite.html",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "cite-truth",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "transport": {
         "type": "stdio"
       },
